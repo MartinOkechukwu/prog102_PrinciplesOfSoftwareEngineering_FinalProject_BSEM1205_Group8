@@ -1,0 +1,2 @@
+# prog102_PrinciplesOfSoftwareEngineering_FinalProject_BSEM1205_Group8
+BSEM1205 Group 8 final project
