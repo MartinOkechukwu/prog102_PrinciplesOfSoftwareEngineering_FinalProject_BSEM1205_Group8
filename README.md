@@ -1,11 +1,13 @@
-Community Health Care Management System
-Overview
+**README**
+
+**Community Health Care Management System**
+**Overview**
 
 The Community Health Care Management System is a user-friendly digital platform designed to improve the management of healthcare services within a community clinic or health center. The system provides an efficient way to manage patient information, appointments, medical records, healthcare professionals, and administrative operations.
 
 This project was designed and prototyped using Figma as part of an academic group project to demonstrate modern healthcare management solutions through an intuitive and accessible user interface.
 
-Project Objectives
+**Project Objective**s
 
 The primary objectives of the system are:
 
